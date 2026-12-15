@@ -1,0 +1,121 @@
+🔑 Got authentication token
+
+🔍 Fetching deployment info for: 6MtDsa1RTK2zAXnhf98jjQCF2845
+   Resolving teams...
+   Trying 6MtDsa1RTK2zAXnhf98jjQCF2845 in personal account...
+   Trying dpl_6MtDsa1RTK2zAXnhf98jjQCF2845 in personal account...
+✅ Got deployment info
+
+📦 Deployment ID:  dpl_6MtDsa1RTK2zAXnhf98jjQCF2845
+🌐 Deployment URL: myportofolio-e11zow37o-chamsds-projects.vercel.app
+📁 Project:        myportofolio
+
+📋 Fetching file tree from API...
+
+✅ Got file tree (9 top-level entries)
+
+📁 Output directory: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source
+
+🗑️  Clearing previous download...
+
+⬇️  Downloading files...
+   (Use --verbose to see detailed progress)
+
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\image\circle_photo.png
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\image\github.png
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\image\images.jpeg
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\image\linkedin.png
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\image\manimage.jpg
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\image\nur_chamdani.jpg
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\image\whatsapp.png
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\project\BengkelSinergiteknik.png
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\file.svg
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\globe.svg
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\next.svg
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\vercel.svg
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\window.svg
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\AboutSection.jsx
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\EmailSections.jsx
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\HeroSections.jsx
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\MenuOverlay.jsx
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\NavLink.jsx
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\Navbar.jsx
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\ProjectCard.jsx
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\ProjectSection.jsx
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\ProjectTag.jsx
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\TabButtons.jsx
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\favicon.ico
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\globals.css
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\layout.js
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\page.js
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\README.md
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\eslint.config.mjs
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\jsconfig.json
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\next.config.mjs
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\package-lock.json
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\package.json
+✅ Downloaded: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\postcss.config.mjs
+
+🎉 All files processed successfully!
+
+📊 Running comparison...
+
+📁 Total files: 34
+   ✅ Downloaded: 34
+   ⏭️  Skipped: 0
+   ❌ Failed: 0
+💾 Total size: 4.93 MB
+
+📈 File types breakdown:
+   jsx               10 files
+   png                5 files
+   svg                5 files
+   mjs                3 files
+   json               3 files
+   jpg                2 files
+   js                 2 files
+   jpeg               1 files
+   ico                1 files
+   css                1 files
+
+🌳 File structure tree:
+
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\eslint.config.mjs
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\jsconfig.json
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\next.config.mjs
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\package-lock.json
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\package.json
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\postcss.config.mjs
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\file.svg
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\globe.svg
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\image\circle_photo.png
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\image\github.png
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\image\images.jpeg
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\image\linkedin.png
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\image\manimage.jpg
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\image\nur_chamdani.jpg
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\image\whatsapp.png
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\next.svg
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\project\BengkelSinergiteknik.png
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\vercel.svg
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\public\window.svg
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\README.md
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\AboutSection.jsx
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\EmailSections.jsx
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\HeroSections.jsx
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\MenuOverlay.jsx
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\Navbar.jsx
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\NavLink.jsx
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\ProjectCard.jsx
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\ProjectSection.jsx
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\ProjectTag.jsx
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\components\TabButtons.jsx
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\favicon.ico
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\globals.css
+├── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\layout.js
+└── 📄 F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\source\src\app\page.js
+
+✨ Download and verification complete!
+📄 Full log saved to: F:\out\dpl_6MtDsa1RTK2zAXnhf98jjQCF2845\download-log.txt
+   (Use --verbose to see file tree and skipped files)
+

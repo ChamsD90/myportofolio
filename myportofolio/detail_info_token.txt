@@ -1,0 +1,2 @@
+ npx vercel-deploy-source-downloader prj_HMbRTeYAFpzEjl6zHAp4yhGdd5Xf --deployment 6MtDsa1RTK2zAXnhf98jjQCF2845
+🔑 Got authentication token
